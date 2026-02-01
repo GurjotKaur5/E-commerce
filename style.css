@@ -1,33 +1,97 @@
+/* ---------- Global Styles ---------- */
 body {
-    font-family: Arial, sans-serif;
-    padding: 20px;
+    margin: 0;
+    padding: 30px;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    color: #333;
 }
 
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* ---------- Controls Section ---------- */
 .controls {
-    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
 }
 
 select {
-    padding: 8px;
-    margin-right: 10px;
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
+select:hover {
+    border-color: #333;
+}
+
+/* ---------- Product Grid ---------- */
 .product-container {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 15px;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 20px;
 }
 
+/* ---------- Product Card ---------- */
 .product {
-    border: 1px solid #ccc;
-    padding: 12px;
-    border-radius: 5px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+.product:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- Product Content ---------- */
 .product h3 {
-    margin: 0 0 5px;
+    margin: 0 0 10px;
+    font-size: 18px;
+    color: #222;
 }
 
 .product p {
-    margin: 3px 0;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* ---------- Highlighted Text ---------- */
+.product p:nth-child(2) {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.product p:nth-child(3) {
+    color: #f39c12;
+    font-weight: 600;
+}
+
+.product p:nth-child(4) {
+    font-size: 13px;
+    color: #555;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+    .controls {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    select {
+        width: 200px;
+    }
 }
